@@ -87,10 +87,7 @@ I'm always looking for ways to make this project even better. Here is what's on 
 
 ---
 
-## 👨‍💻 Let's Connect!
-Built by **Vishal Yadav**
-* [Check out my GitHub](https://github.com/yourusername)
-* [Connect on LinkedIn](https://linkedin.com/in/yourprofile)
+
 
 <br>
 
